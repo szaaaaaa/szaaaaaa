@@ -16,20 +16,6 @@
 | [**C_manager**](https://github.com/szaaaaaa/C_manager) | Rust + Local LLM Desktop System | Dual-worker NTFS MFT disk scanner in Rust + Tauri 2, paired with local `llama.cpp` (GGUF + GBNF structured output) and multi-turn evidence-grounded web search. |
 | [**MambaResearch**](https://github.com/szaaaaaa/MambaResearch) | MCP Research Workbench Plugin | Standalone Windows x64 Codex plugin packaging 5 MCP servers, in-process ASGI, inline HTML MCP Apps UI, and reproducible experiment workflows (46 automated checks). |
 
-<details>
-<summary><b>Benchmark Peek — MambaVoiceLab 4-Engine Public ASR Trade-off (430 utterances)</b></summary>
-
-| ASR Engine | AISHELL-1 CER | WenetSpeech CER | LibriSpeech WER | RTF | Utterance P95 |
-|---|---:|---:|---:|---:|---:|
-| Whisper base | 22.79% | 26.88% | 8.04% | 0.040 | 328 ms |
-| SenseVoice-Small | 6.61% | 7.60% | 5.80% | **0.032** | **218 ms** |
-| Whisper large-v3-turbo | 9.14% | 11.15% | 4.69% | 0.047 | 271 ms |
-| Qwen3-ASR 0.6B | **2.81%** | **4.79%** | **4.46%** | 0.143 | 927 ms |
-
-<sub>Full methodology & reproducible scripts in <a href="https://github.com/szaaaaaa/MambaVoiceLab/blob/main/docs/experiments/2026-12-02-public-asr-benchmark.md">MambaVoiceLab / public-asr-benchmark</a>.</sub>
-
-</details>
-
 ### Tech Stack
 - **Speech & Audio**: `Silero VAD` · `FunASR` · `faster-whisper` · `SenseVoice` · `Qwen3-ASR/TTS` · `MeloTTS` · `PyAnnote` · `ReDimNet2`
 - **ML & Inference**: `PyTorch` · `vLLM` · `ONNX Runtime` · `CTranslate2` · `llama.cpp (GGUF/GBNF)` · `scikit-learn` · `XGBoost`
