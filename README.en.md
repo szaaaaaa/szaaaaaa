@@ -1,4 +1,4 @@
-## Ziang Shi (石子昂)
+## Ziang Shi
 
 [中文](https://github.com/szaaaaaa) · **English**
 
