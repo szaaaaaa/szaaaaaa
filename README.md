@@ -1,27 +1,29 @@
-## Ziang Shi (石子昂)
+## 石子昂（Ziang Shi）
 
-**Speech Algorithm & AI Systems Engineer** · MSc Scientific & Data Intensive Computing @ UCL  
+**中文** · [English](https://github.com/szaaaaaa/szaaaaaa/blob/main/README.en.md)
+
+**语音算法工程 / AI 系统开发** · 伦敦大学学院（UCL）硕士（MSc Scientific & Data Intensive Computing）  
 专注实时语音交互链路、全双工语音 Agent、推理并发优化与可复现评测体系。
 
-> **Working Principles**
-> - *Measure before optimizing; revert fast when quality regresses.*
-> - *Every millisecond in voice interaction shows — chasing sub-500ms full-duplex turn-taking on consumer GPUs.*
+> **工程原则**
+> - *先量化再优化；一旦质量回归，果断止损回滚。*
+> - *语音交互里每一百毫秒都能被感知——在消费级 GPU 上追求 500ms 级全双工轮次响应。*
 
-### Featured Projects
+### 代表项目
 
-| Project | Focus | Highlights |
+| 项目 | 方向 | 核心亮点 |
 |---|---|---|
-| [**MambaVoiceLab**](https://github.com/szaaaaaa/MambaVoiceLab) | Full-Duplex Local Voice Agent & Benchmark | Streaming ASR + `CausalTurnGRU` turn-taking + barge-in state machine + local TTS. 430-utterance public ASR benchmark; real-time regressions cut EOT latency `1100→420 ms`, barge-in P50 `1500→420 ms`, and decode RTF `0.94→0.46`. |
-| [**AMuCS Affect Fusion**](https://github.com/szaaaaaa/AmuCS-multimodal-affect-fusion) | Multimodal Time-Series Modeling | Registry-driven PyTorch framework aligning 5 Hz CLIP video, async KM events, and 60 Hz telemetry. 216-run sweep across 9 architectures (EFT/MFT/LFT/CMA/InfoNCE/TCN) with cross-subject generalization analysis vs. XGBoost. |
-| [**C_manager**](https://github.com/szaaaaaa/C_manager) | Rust + Local LLM Desktop System | Dual-worker NTFS MFT disk scanner in Rust + Tauri 2, paired with local `llama.cpp` (GGUF + GBNF structured output) and multi-turn evidence-grounded web search. |
-| [**MambaResearch**](https://github.com/szaaaaaa/MambaResearch) | MCP Research Workbench Plugin | Standalone Windows x64 Codex plugin packaging 5 MCP servers, in-process ASGI, inline HTML MCP Apps UI, and reproducible experiment workflows (46 automated checks). |
+| [**MambaVoiceLab**](https://github.com/szaaaaaa/MambaVoiceLab) | 全双工本地语音 Agent 与评测 | 串联流式 ASR、`CausalTurnGRU` 轮次判停、打断/附和状态机与本地 TTS。完成 430 段公开语料四引擎 ASR 基准；实时回归优化将 EOT 延迟由 `1100→420 ms`、打断 P50 由 `1500→420 ms`、解码 RTF 由 `0.94→0.46`。 |
+| [**AMuCS Affect Fusion**](https://github.com/szaaaaaa/AmuCS-multimodal-affect-fusion) | 多模态时序建模与消融框架 | 注册表驱动的 PyTorch 框架，对齐 5 Hz CLIP 视频、异步键鼠事件与 60 Hz 遥测流。覆盖 9 种架构（EFT/MFT/LFT/CMA/InfoNCE/多尺度卷积）共 216 组实验，并完成跨被试泛化与 XGBoost 基线对比分析。 |
+| [**C_manager**](https://github.com/szaaaaaa/C_manager) | Rust + 本地大模型桌面工具 | 基于 Rust + Tauri 2 实现双线程 NTFS MFT 磁盘扫描，结合本地 `llama.cpp`（GGUF + GBNF 结构化约束）与多轮联网检索实现带原始引用校验的文件释义。 |
+| [**MambaResearch**](https://github.com/szaaaaaa/MambaResearch) | MCP 科研工作台插件 | 面向 Codex App 的 Windows x64 独立插件包，集成 5 个 MCP 服务、进程内 ASGI、单文件内联 HTML 界面与可复现实验流程（46 项自动化回归检查）。 |
 
-### Tech Stack
-- **Speech & Audio**: `Silero VAD` · `FunASR` · `faster-whisper` · `SenseVoice` · `Qwen3-ASR/TTS` · `MeloTTS` · `PyAnnote` · `ReDimNet2`
-- **ML & Inference**: `PyTorch` · `vLLM` · `ONNX Runtime` · `CTranslate2` · `llama.cpp (GGUF/GBNF)` · `scikit-learn` · `XGBoost`
-- **Engineering**: `Python` · `TypeScript` · `Rust` · `FastAPI` · `WebSocket` · `Docker` · `Redis Streams` · `pytest`
+### 技术栈
+- **语音与交互**：`Silero VAD` · `FunASR` · `faster-whisper` · `SenseVoice` · `Qwen3-ASR/TTS` · `MeloTTS` · `PyAnnote` · `ReDimNet2`
+- **模型与推理**：`PyTorch` · `vLLM` · `ONNX Runtime` · `CTranslate2` · `llama.cpp (GGUF/GBNF)` · `scikit-learn` · `XGBoost`
+- **工程开发**：`Python` · `TypeScript` · `Rust` · `FastAPI` · `WebSocket` · `Docker` · `Redis Streams` · `pytest`
 
-### Activity
+### 贡献动态
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/szaaaaaa/szaaaaaa/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/szaaaaaa/szaaaaaa/output/github-contribution-grid-snake.svg" />
@@ -29,4 +31,4 @@
 </picture>
 
 ---
-<sub>Email: `ziangshi34@gmail.com` · Open to Speech Algorithm Engineering / Real-Time Voice Interaction & Inference roles.</sub>
+<sub>邮箱：`ziangshi34@gmail.com` · 关注语音算法工程、实时语音交互与推理优化相关机会。</sub>
