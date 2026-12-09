@@ -1,4 +1,4 @@
-## 石子昂（Ziang Shi）
+## 石子昂
 
 **中文** · [English](https://github.com/szaaaaaa/szaaaaaa/blob/main/README.en.md)
 
