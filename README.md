@@ -6,8 +6,8 @@ ziang@ucl:~$ whoami --verbose
   focus     : 专注实时语音交互链路、全双工语音 Agent、推理并发优化与可复现评测体系
 
 ziang@ucl:~$ speech-pipeline --mode full-duplex
-  [mic] ▁▂▅▇█▆▃▁ ─▶ VAD ─▶ Streaming ASR ─▶ CausalTurnGRU ─▶ Barge-in FSM ─▶ TTS ─▶ [out]
-                    └─────── EOT 420ms · Barge-in P50 420ms · Decode RTF 0.46 ───────┘
+  [mic] --> VAD --> Streaming ASR --> CausalTurnGRU --> Barge-in FSM --> TTS --> [out]
+            +---------- EOT 420ms | Barge-in P50 420ms | RTF 0.46 ---------+
 ```
 
 > **Working Principles**
