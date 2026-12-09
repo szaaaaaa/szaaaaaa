@@ -42,5 +42,12 @@ ziang@ucl:~$ speech-pipeline --mode full-duplex
 - **ML & Inference**: `PyTorch` · `vLLM` · `ONNX Runtime` · `CTranslate2` · `llama.cpp (GGUF/GBNF)` · `scikit-learn` · `XGBoost`
 - **Engineering**: `Python` · `TypeScript` · `Rust` · `FastAPI` · `WebSocket` · `Docker` · `Redis Streams` · `pytest`
 
+### Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/szaaaaaa/szaaaaaa/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/szaaaaaa/szaaaaaa/output/github-contribution-grid-snake.svg" />
+  <img alt="github-contribution-grid-snake" src="https://raw.githubusercontent.com/szaaaaaa/szaaaaaa/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ---
 <sub>Email: `ziangshi34@gmail.com` · Open to Speech Algorithm Engineering / Real-Time Voice Interaction & Inference roles.</sub>
